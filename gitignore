@@ -1,0 +1,26 @@
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos y resultados generados (el dataset está en OneDrive)
+data/
+trabajo/
+food-101/
+*.zip
+*.tar
+*.npy
+
+# Vídeo de la demo (está en OneDrive)
+*.mp4
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
