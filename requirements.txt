@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+pillow
+joblib
+threadpoolctl
+scikit-learn
+scikit-image
+torch
+torchvision
+transformers
+faiss-cpu
+ipywidgets
